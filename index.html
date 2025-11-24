@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online voting system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+   <div id="head01">
+    <h1 id="hh1">online voting system</h1>
+    <p id="hp1">wellcome to online voting system  </p>
+    <p id="hp1">this online voting system made by our team btech 2nd year student</p>
+    <hr> 
+  </div> 
+   <div id="form1"><form action="api/login.php" method="post" enctype="multipart/form-data">
+    <h2 id="fh3">login</h2><br>
+    <input type="number" name="adhar" placeholder="Adhar number" required ><br><br>
+    <input type="password" name="password" placeholder="password"  required><br><br>
+    <select id="select1" name="role" required>
+            <option value="1">voter</option>
+            <option value="2">party</option>
+    </select><br><br>
+     <button id="b1" type="submit">Login</button><br><br>
+     <p id="p1">new user ? <a id="r1" href="routes/register.html">ragister here</a></p>
+   </form></div>
+  
+  
+  
+
+</body>
+</html>

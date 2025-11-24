@@ -1,0 +1,30 @@
+body{
+    text-align: center;
+    background-color:#0e6253;
+}
+input{
+    
+    padding: 10px;
+    border: 2px solid black ;
+    border-radius: 3px;
+}
+#ad1{
+    width: 355px;
+}
+#p2{
+   
+    font-size: 17px;
+}
+#select3{
+    height: 45px;
+    width: 270px;
+    border: 2px solid black;
+    border-radius: 3px;
+}
+#b1{background-color: rgba(14, 8, 38, 0.689);
+    color: white;
+    width: 150px;
+    height: 45px;
+    border: 2px solid black;
+    border-radius: 3px;
+}

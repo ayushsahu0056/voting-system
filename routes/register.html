@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ragister</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div id="rh1">
+       <h1>wellcome to Registration portal </h1>
+        <P>vote is the soul of the democracy </P>
+    </div>
+    <hr>
+    <div id="r1">
+        <form action="../api/register.php" method="post" enctype="multipart/form-data">
+     <h3>Registration</h3>
+     <input type="text" name="name" placeholder="Name" required>
+     <input type="number" name="adhar" placeholder="adhar number" required><br> <br>
+     <input type="password" name="password" placeholder="password">
+     <input type="password" name="cpassword" placeholder="confirm password"  required><br> <br>
+     <input id="ad1" type="text" name="address" placeholder="Address" required>
+   <p id="p2">upload image: <input type="file" name="photo" required></p>
+    <p id="p2">select your role: <select id="select3" name="role" required>
+        <option value="1">voter</option>
+        <option value="2">group</option>
+     </select></p>
+     <button id="b1" >ragister</button><br> <br>
+    <p id="p2"> Already user?<a href="../index.html">login here</a></p>
+     </form>
+    </div>
+</body>
+</html>
